@@ -1,5 +1,8 @@
 require "test_helper"
 
+# TODO: Remove when https://github.com/teamcapybara/capybara/pull/2867 is merged
+ENV["SE_BROWSER_VERSION"] ||= "157"
+
 class ApplicationSystemTestCase < ActionDispatch::SystemTestCase
   driven_by :selenium, using: :headless_chrome, screen_size: [ 1400, 1400 ]
 
