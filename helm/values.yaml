@@ -232,7 +232,7 @@ rpcServer:
   image:
     repository: ruby
     pullPolicy: IfNotPresent
-    tag: "3.4.8"
+    tag: "3.4.13"
   replicaCount: 1
   imagePullSecrets: []
   podAnnotations: {}
